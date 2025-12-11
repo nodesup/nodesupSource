@@ -1,0 +1,26 @@
+# General artifacts
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+.cxx/
+
+# Android Studio
+captures/
+.externalNativeBuild/
+
+# Kotlin
+**/out/
+
+# Misc
+*.keystore
+*.jks
