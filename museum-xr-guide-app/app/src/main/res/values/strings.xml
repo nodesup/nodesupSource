@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Museum XR Guide</string>
+    <string name="camera_permission_title">Доступ к камере</string>
+    <string name="camera_permission_message">Для XR-гида нужен доступ к камере, чтобы распознавать экспонаты.</string>
+    <string name="grant_permission">Предоставить доступ</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="narration_play">Слушать рассказ</string>
+    <string name="narration_pause">Пауза</string>
+</resources>
